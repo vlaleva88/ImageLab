@@ -5,6 +5,8 @@
 #include "Images/PGMImage.h"
 #include "Images/PPMImage.h"
 
+#include <algorithm>
+#include <cmath>
 
 void SobelFilter::visit(PPMImage &image) {
     GreyscaleFilter gs;

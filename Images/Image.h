@@ -3,6 +3,7 @@
 
 #include<iostream>
 #include <vector>
+#include <memory>
 
 #include "Images/ImageVisitor.h"
 #include "Utils/String.h"

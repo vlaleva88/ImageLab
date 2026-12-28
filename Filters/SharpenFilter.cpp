@@ -3,6 +3,8 @@
 #include "Images/PGMImage.h"
 #include "Images/PPMImage.h"
 
+#include <algorithm>
+
 void SharpenFilter::visit(PGMImage &image) {
     PGMImage result = image;
     for (int y = 1; y < image.getHeight() - 1; y++) {

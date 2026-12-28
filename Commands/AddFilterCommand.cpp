@@ -1,6 +1,6 @@
 #include "Commands/AddFilterCommand.h"
 
-#include "FilterFactory.hpp"
+#include "Filters/FilterFactory.hpp"
 
 AddFilterCommand::AddFilterCommand(int imageIndex, std::unique_ptr<Filter> filter) : imageIndex(imageIndex),
                                                                            filter(std::move(filter)) {
