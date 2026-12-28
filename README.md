@@ -61,5 +61,5 @@
    ```bash
    git clone [https://github.com/vlaleva88/ImageLab.git](https://github.com/vlaleva88/ImageLab.git)
    cd ImageLab
-   ---
+   ```
    
