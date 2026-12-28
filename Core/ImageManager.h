@@ -2,8 +2,8 @@
 #define IMAGELAB_IMAGEMANAGER_H
 #include <memory>
 
-#include "Image.h"
-#include "../Utils/Vector.hpp"
+#include "Images/Image.h"
+#include "Utils/Vector.hpp"
 
 
 class Filter;

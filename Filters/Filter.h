@@ -1,7 +1,7 @@
 #ifndef IMAGELAB_FILTER_H
 #define IMAGELAB_FILTER_H
 
-#include "../Utils/Image.h"
+#include "Images/Image.h"
 
 class Filter : public ImageVisitor {
 public:

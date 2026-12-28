@@ -1,7 +1,7 @@
-#include "../Filters/GreyscaleFilter.h"
+#include "Filters/GreyscaleFilter.h"
 
-#include "../Image Formats/PPMImage.h"
-#include "../Utils/Vector.hpp"
+#include "Images/PPMImage.h"
+#include "Utils/Vector.hpp"
 
 void GreyscaleFilter::visit(PPMImage &image) {
     Vector<RGB>& pixels = image.getPixels();

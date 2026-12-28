@@ -1,8 +1,8 @@
-#include "../Filters/NegativeFilter.h"
+#include "Filters/NegativeFilter.h"
 
-#include "../Image Formats/PBMImage.h"
-#include "../Image Formats/PGMImage.h"
-#include "../Image Formats/PPMImage.h"
+#include "Images/PBMImage.h"
+#include "Images/PGMImage.h"
+#include "Images/PPMImage.h"
 
 void NegativeFilter::visit(PPMImage &image) {
     Vector<RGB>& pixels = image.getPixels();

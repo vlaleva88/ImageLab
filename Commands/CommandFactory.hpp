@@ -2,18 +2,18 @@
 #include <memory>
 #include <sstream>
 
-#include "../Commands/AddFilterCommand.h"
-#include "FilterFactory.hpp"
-#include "../Commands/ICommand.h"
-#include "ImageManager.h"
-#include "../Commands/LoadCommand.h"
-#include "../Commands/QuitCommand.h"
-#include "../Commands/RemoveFilterCommand.h"
-#include "../Commands/RunAllCommand.h"
-#include "../Commands/RunCommand.h"
-#include "../Commands/SaveCommand.h"
-#include "../Commands/ShowAllFiltersCommand.h"
-#include "../Commands/ShowFiltersCommand.h"
+#include "Commands/AddFilterCommand.h"
+#include "Filters/FilterFactory.hpp"
+#include "Commands/ICommand.h"
+#include "Core/ImageManager.h"
+#include "Commands/LoadCommand.h"
+#include "Commands/QuitCommand.h"
+#include "Commands/RemoveFilterCommand.h"
+#include "Commands/RunAllCommand.h"
+#include "Commands/RunCommand.h"
+#include "Commands/SaveCommand.h"
+#include "Commands/ShowAllFiltersCommand.h"
+#include "Commands/ShowFiltersCommand.h"
 
 class CommandFactory {
 public:

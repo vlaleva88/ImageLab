@@ -1,11 +1,11 @@
 #include<iostream>
 
-#include "CommandFactory.hpp"
-#include "ImageFactory.hpp"
-#include "ImageManager.h"
-#include "../Image Formats/PBMImage.h"
-#include "../Image Formats/PGMImage.h"
-#include "../Image Formats/PPMImage.h"
+#include "Commands/CommandFactory.hpp"
+#include "Images/ImageFactory.hpp"
+#include "Core/ImageManager.h"
+#include "Images/PBMImage.h"
+#include "Images/PGMImage.h"
+#include "Images/PPMImage.h"
 
 void allCommands() {
     std::cout << "* load <path>\n";

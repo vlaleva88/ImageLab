@@ -1,8 +1,8 @@
 #include "ImageManager.h"
 
-#include "../Filters/Filter.h"
-#include "ImageFactory.hpp"
-#include "ImageWriter.h"
+#include "Filters/Filter.h"
+#include "Images/ImageFactory.hpp"
+#include "Core/ImageWriter.h"
 
 String ImageManager::
 generateOutputName(const String &filename,

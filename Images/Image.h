@@ -4,8 +4,8 @@
 #include<iostream>
 #include <vector>
 
-#include "ImageVisitor.h"
-#include "../Utils/String.h"
+#include "Images/ImageVisitor.h"
+#include "Utils/String.h"
 
 struct RGB {
     unsigned short red;

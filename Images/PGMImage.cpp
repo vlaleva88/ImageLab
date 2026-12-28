@@ -1,4 +1,4 @@
-#include "PGMImage.h"
+#include "Images/PGMImage.h"
 
 #include <fstream>
 

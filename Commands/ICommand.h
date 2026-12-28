@@ -1,7 +1,7 @@
 #ifndef IMAGELAB_ICOMMAND_H
 #define IMAGELAB_ICOMMAND_H
 
-#include "ImageManager.h"
+#include "Core/ImageManager.h"
 
 class ICommand {
 public:

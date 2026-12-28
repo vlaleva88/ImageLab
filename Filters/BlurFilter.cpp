@@ -1,8 +1,8 @@
-#include "../Filters/BlurFilter.h"
+#include "Filters/BlurFilter.h"
 
-#include "../Image Formats/PBMImage.h"
-#include "../Image Formats/PGMImage.h"
-#include "../Image Formats/PPMImage.h"
+#include "Images/PBMImage.h"
+#include "Images/PGMImage.h"
+#include "Images/PPMImage.h"
 
 void BlurFilter::visit(PBMImage &image) {
     PBMImage result = image;

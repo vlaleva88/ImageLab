@@ -1,8 +1,8 @@
 #ifndef IMAGELAB_LOADCOMMAND_H
 #define IMAGELAB_LOADCOMMAND_H
 
-#include "../Commands/ICommand.h"
-#include "ImageManager.h"
+#include "Commands/ICommand.h"
+#include "Core/ImageManager.h"
 
 
 class LoadCommand : public ICommand {

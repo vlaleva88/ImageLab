@@ -1,9 +1,9 @@
-#include "../Filters/SobelFilter.h"
+#include "Filters/SobelFilter.h"
 
-#include "../Filters/GreyscaleFilter.h"
-#include "../Image Formats/PBMImage.h"
-#include "../Image Formats/PGMImage.h"
-#include "../Image Formats/PPMImage.h"
+#include "Filters/GreyscaleFilter.h"
+#include "Images/PBMImage.h"
+#include "Images/PGMImage.h"
+#include "Images/PPMImage.h"
 
 
 void SobelFilter::visit(PPMImage &image) {

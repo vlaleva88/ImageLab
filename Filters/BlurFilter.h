@@ -2,7 +2,7 @@
 #define IMAGELAB_BLURFILTER_H
 #include <memory>
 
-#include "../Filters/Filter.h"
+#include "Filters/Filter.h"
 
 
 class BlurFilter : public Filter {

@@ -1,9 +1,9 @@
 #pragma once
 
-#include "Image.h"
-#include "../Image Formats/PPMImage.h"
-#include "../Image Formats/PGMImage.h"
-#include "../Image Formats/PBMImage.h"
+#include "Images/Image.h"
+#include "Images/PPMImage.h"
+#include "Images/PGMImage.h"
+#include "Images/PBMImage.h"
 
 class ImageFactory {
     static constexpr int MIN_FILE_LENGTH = 4;

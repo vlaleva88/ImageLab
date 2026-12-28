@@ -1,8 +1,8 @@
 #ifndef IMAGELAB_QUITCOMMAND_H
 #define IMAGELAB_QUITCOMMAND_H
 
-#include "../Commands/ICommand.h"
-#include "ImageManager.h"
+#include "Commands/ICommand.h"
+#include "Core/ImageManager.h"
 
 
 class QuitCommand : public ICommand {

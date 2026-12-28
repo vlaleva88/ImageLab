@@ -1,9 +1,9 @@
-#include "../Filters/ThresholdFilter.h"
+#include "Filters/ThresholdFilter.h"
 
-#include "../Filters/NegativeFilter.h"
-#include "../Image Formats/PBMImage.h"
-#include "../Image Formats/PGMImage.h"
-#include "../Image Formats/PPMImage.h"
+#include "Filters/NegativeFilter.h"
+#include "Images/PBMImage.h"
+#include "Images/PGMImage.h"
+#include "Images/PPMImage.h"
 
 
 void ThresholdFilter::visit(PGMImage &image) {

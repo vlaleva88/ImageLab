@@ -1,4 +1,4 @@
-#include "../Image Formats/PBMImage.h"
+#include "Images/PBMImage.h"
 
 #include <fstream>
 

@@ -1,6 +1,6 @@
 #ifndef IMAGELAB_IMAGEWRITER_H
 #define IMAGELAB_IMAGEWRITER_H
-#include "Image.h"
+#include "Images/Image.h"
 
 
 class ImageWriter {

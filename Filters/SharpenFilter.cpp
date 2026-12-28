@@ -1,7 +1,7 @@
-#include "../Filters/SharpenFilter.h"
+#include "Filters/SharpenFilter.h"
 
-#include "../Image Formats/PGMImage.h"
-#include "../Image Formats/PPMImage.h"
+#include "Images/PGMImage.h"
+#include "Images/PPMImage.h"
 
 void SharpenFilter::visit(PGMImage &image) {
     PGMImage result = image;

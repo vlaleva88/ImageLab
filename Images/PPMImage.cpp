@@ -1,4 +1,4 @@
-#include "PPMImage.h"
+#include "Images/PPMImage.h"
 
 #include <fstream>
 

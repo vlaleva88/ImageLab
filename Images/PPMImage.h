@@ -1,8 +1,8 @@
 #ifndef IMAGELAB_PPMIMAGE_H
 #define IMAGELAB_PPMIMAGE_H
 
-#include "Image.h"
-#include "Vector.hpp"
+#include "Images/Image.h"
+#include "Utils/Vector.hpp"
 
 
 class PPMImage : public Image {
